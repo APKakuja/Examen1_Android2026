@@ -9,11 +9,11 @@
         <item
             android:id="@+id/navSearch"
             android:icon="@drawable/wifim"
-            android:title="Buscar" />
+            android:title="Wifi" />
 
         <item
             android:id="@+id/navProfile"
             android:icon="@drawable/sendm"
-            android:title="Perfil" />
+            android:title="Send" />
 
 </menu>
